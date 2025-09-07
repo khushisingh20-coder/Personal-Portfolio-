@@ -1,0 +1,60 @@
+* {
+    margin: 0;
+    padding: 0;
+    
+}
+.header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 30px;
+
+}
+.profile-img {
+    height: 150px;
+    width: 150px;
+    border-radius: 50%;
+    object-fit: cover;
+    border: 2px solid black;
+}
+
+.container {
+    display: flex;
+    justify-content: space-evenly;
+}
+.container1 {
+    color: black;
+    padding: 15px;
+    font-size: 1.75rem;
+}
+ul {
+    padding: 25px;
+    font-size: 1rem;
+    line-height: 25px;
+    color: #292D2D;
+}
+h6 {
+    color: #292D2D;
+}
+h5 {
+    color: #3B3F3F  ;
+}
+
+.container2 {
+    color: black;
+    padding: 15px;
+    font-size: 1.75rem;
+    
+    
+}
+ol {
+    padding: 30px;
+    line-height: 30px;
+}
+p {
+    color: #292D2D;
+    font-size: 1.3rem;
+    
+}
+
+
